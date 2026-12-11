@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bugün Ne Pişirsem?</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="kap">
+    <header class="baslik">
+      <h1><a href="/">Bugün Ne Pişirsem?</a></h1>
+      <p>Elindeki malzemeleri tek tek ekle, sana uygun tarifleri bulalım.</p>
+    </header>
+
+    <!-- Arama formu: gönderilince sayfa yeni bilgilerle tekrar yüklenir -->
+    <form class="arama" action="/" method="get">
+      <input type="text" name="yeni" list="malzeme-listesi" autocomplete="off"
+             placeholder="Bir malzeme yaz, Enter'a bas (örn. domates)" autofocus>
+      <button type="submit">Ekle</button>
+
+      <!-- Yazarken çıkan öneri listesi -->
+      <datalist id="malzeme-listesi">
+        {% for malzeme in tum_malzemeler %}
+          <option value="{{ malzeme }}">
+        {% endfor %}
+      </datalist>
+
+      <!-- Eklenen malzemeler: işareti kaldırılınca form gönderilir ve malzeme çıkar -->
+      {% if malzemeler %}
+        <div class="secilenler">
+          {% for malzeme in malzemeler %}
+            <label class="cip">
+              <input type="checkbox" name="m" value="{{ malzeme }}" checked onchange="this.form.submit()">
+              {{ malzeme }}
+            </label>
+          {% endfor %}
+        </div>
+        <p class="ipucu">Çıkarmak istediğin malzemenin işaretini kaldır.</p>
+      {% endif %}
+
+      <label class="secim">
+        <input type="checkbox" name="turk" value="1" {% if sadece_turk %}checked{% endif %}>
+        Sadece Türk yemekleri
+      </label>
+
+      <!-- Tarifler sadece bu düğmeye basılınca aranır -->
+      <button class="getir" type="submit" name="ara" value="1">Tarifleri Getir</button>
+    </form>
+
+    {% if hata %}
+      <p class="uyari">{{ hata }}</p>
+    {% endif %}
+
+    {% if taninmayan %}
+      <p class="uyari"><strong>{{ taninmayan }}</strong> tanınmadı. Listeden bir malzeme seçmeyi dene.</p>
+    {% endif %}
+
+    {% if ara and not malzemeler %}
+      <p class="uyari">Önce en az bir malzeme ekle.</p>
+    {% endif %}
+
+    {% if ara and malzemeler and not hata %}
+      {% if tarifler %}
+        <section class="liste">
+          {% for tarif in tarifler %}
+            <a class="kart" href="/tarif/{{ tarif.id }}?{% for m in malzemeler %}m={{ m }}&{% endfor %}{% if sadece_turk %}turk=1{% endif %}">
+              <img src="{{ tarif.resim }}/medium" alt="{{ tarif.ad }}">
+              <div class="kart-yazi">
+                <h2>{{ tarif.ad }}</h2>
+                <span class="rozet">%{{ tarif.uyum }} uyumlu</span>
+              </div>
+            </a>
+          {% endfor %}
+        </section>
+      {% else %}
+        <p class="uyari">Bu malzemelerle en az %{{ sinir }} uyumlu tarif bulunamadı. Bir malzemenin işaretini kaldırıp tekrar dene.</p>
+      {% endif %}
+    {% endif %}
+  </main>
+</body>
+</html>

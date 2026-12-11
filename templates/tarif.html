@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ tarif.ad }} - Bugün Ne Pişirsem?</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="kap">
+    <!-- Geri dönünce seçilen malzemeler kaybolmasın diye adrese ekliyoruz -->
+    <a class="geri" href="/?{% for m in malzemeler %}m={{ m }}&{% endfor %}{% if sadece_turk %}turk=1&{% endif %}ara=1">&larr; Tariflere dön</a>
+
+    <article class="tarif">
+      <img class="tarif-resim" src="{{ tarif.resim }}" alt="{{ tarif.ad }}">
+      <h1>{{ tarif.ad }}</h1>
+
+      <h2>Malzemeler</h2>
+      <ul class="malzemeler">
+        {% for malzeme in tarif.malzemeler %}
+          {% if malzeme.elimde_var %}
+            <li class="var">{{ malzeme.metin }}</li>
+          {% else %}
+            <li>{{ malzeme.metin }}</li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+      {% if malzemeler %}
+        <p class="not">Yeşil olanlar elindeki malzemeler.</p>
+      {% endif %}
+
+      <h2>Hazırlanışı</h2>
+      <ol class="adimlar">
+        {% for adim in tarif.adimlar %}
+          <li>{{ adim }}</li>
+        {% endfor %}
+      </ol>
+
+      {% if tarif.video %}
+        <p><a class="video" href="{{ tarif.video }}" target="_blank">Videosunu izle</a></p>
+      {% endif %}
+    </article>
+  </main>
+</body>
+</html>

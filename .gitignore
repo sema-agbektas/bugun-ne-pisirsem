@@ -1,0 +1,5 @@
+# GitHub'a gönderilmeyecek klasörler
+.venv/
+__pycache__/
+.claude/
+.vscode/
