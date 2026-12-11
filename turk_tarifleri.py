@@ -11,10 +11,15 @@ def turk_tariflerini_getir():
     # API'deki 30 Türk yemeğini malzemeleriyle birlikte indirir.
     # Sadece ilk seferde indirir, sonra saklanan listeyi kullanır.
     if len(turk_tarifleri) == 0:
+        # Önce geçici bir listeye indiriyoruz. Bağlantı yarıda koparsa
+        # eksik liste saklanmaz, sonraki aramada baştan indirilir.
+        inenler = []
         ozetler = api_istek("filter.php?a=Turkish")["meals"]
         for ozet in ozetler:
             yemek = api_istek("lookup.php?i=" + ozet["idMeal"])["meals"][0]
-            turk_tarifleri.append(yemek)
+            inenler.append(yemek)
+        # Hepsi indi, artık saklayabiliriz
+        turk_tarifleri.extend(inenler)
     return turk_tarifleri
 
 
