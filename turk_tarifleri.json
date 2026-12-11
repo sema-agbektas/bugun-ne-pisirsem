@@ -1,0 +1,322 @@
+[
+  {
+    "id": "turk-1",
+    "ad": "Menemen",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "3 adet yumurta", "adlar": ["yumurta"]},
+      {"metin": "3 adet olgun domates", "adlar": ["domates"]},
+      {"metin": "2 adet yeşil biber", "adlar": ["biber"]},
+      {"metin": "1 adet küçük soğan (isteğe bağlı)", "adlar": ["soğan"]},
+      {"metin": "1 yemek kaşığı tereyağı", "adlar": ["tereyağı"]},
+      {"metin": "Tuz, karabiber, pul biber", "adlar": []}
+    ],
+    "adimlar": [
+      "Soğanı ve biberleri küçük küçük doğra, tereyağında yumuşayana kadar kavur.",
+      "Domateslerin kabuğunu soyup doğra, tavaya ekle. Suyunu biraz çekene kadar pişir.",
+      "Tuzunu ve baharatlarını ekle.",
+      "Yumurtaları kır, hafifçe karıştırarak pişir. Ekmekle sıcak servis et."
+    ]
+  },
+  {
+    "id": "turk-2",
+    "ad": "Kırmızı Mercimek Çorbası",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "1,5 su bardağı kırmızı mercimek", "adlar": ["mercimek"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "1 adet havuç", "adlar": ["havuç"]},
+      {"metin": "1 adet küçük patates", "adlar": ["patates"]},
+      {"metin": "2 yemek kaşığı tereyağı", "adlar": ["tereyağı"]},
+      {"metin": "Servis için limon", "adlar": ["limon"]},
+      {"metin": "1 yemek kaşığı salça", "adlar": []},
+      {"metin": "7 su bardağı su", "adlar": []},
+      {"metin": "Tuz, kuru nane, pul biber", "adlar": []}
+    ],
+    "adimlar": [
+      "Soğanı, havucu ve patatesi doğra. Tereyağının yarısında birkaç dakika kavur, salçayı ekleyip karıştır.",
+      "Yıkanmış mercimeği ve suyu ekle. Mercimekler ve sebzeler yumuşayana kadar yaklaşık 25 dakika pişir.",
+      "Çorbayı blenderdan geçir, tuzunu ekle. Çok koyuysa biraz sıcak su ilave et.",
+      "Kalan tereyağını erit, nane ve pul biberi ekleyip çorbanın üzerine gezdir. Limonla servis et."
+    ]
+  },
+  {
+    "id": "turk-3",
+    "ad": "Karnıyarık",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "5 adet patlıcan", "adlar": ["patlıcan"]},
+      {"metin": "300 gram kıyma", "adlar": ["kıyma"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "2 diş sarımsak", "adlar": ["sarımsak"]},
+      {"metin": "2 adet domates", "adlar": ["domates"]},
+      {"metin": "3 adet yeşil biber", "adlar": ["biber"]},
+      {"metin": "Yarım demet maydanoz", "adlar": ["maydanoz"]},
+      {"metin": "1 yemek kaşığı salça", "adlar": []},
+      {"metin": "Kızartmak için sıvı yağ, tuz, karabiber", "adlar": []}
+    ],
+    "adimlar": [
+      "Patlıcanları alacalı soy, tuzlu suda 20 dakika beklet. Kurulayıp az yağda her tarafını kızart.",
+      "Soğanı kavur, kıymayı ekleyip suyunu çekene kadar pişir. Sarımsağı, doğranmış bir domatesi, bir biberi ve baharatları ekle.",
+      "Ocaktan alıp kıyılmış maydanozu karıştır.",
+      "Patlıcanların ortasını yar, iç harcı doldur. Üzerlerine domates ve biber dilimleri koy.",
+      "Salçayı bir su bardağı sıcak suyla açıp tepsiye dök. 180 derece fırında yaklaşık 30 dakika pişir."
+    ]
+  },
+  {
+    "id": "turk-4",
+    "ad": "İmam Bayıldı",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "4 adet patlıcan", "adlar": ["patlıcan"]},
+      {"metin": "3 adet soğan", "adlar": ["soğan"]},
+      {"metin": "4 diş sarımsak", "adlar": ["sarımsak"]},
+      {"metin": "3 adet domates", "adlar": ["domates"]},
+      {"metin": "2 adet yeşil biber", "adlar": ["biber"]},
+      {"metin": "Yarım demet maydanoz", "adlar": ["maydanoz"]},
+      {"metin": "Yarım çay bardağı zeytinyağı", "adlar": []},
+      {"metin": "1 tatlı kaşığı şeker, tuz", "adlar": []}
+    ],
+    "adimlar": [
+      "Patlıcanları alacalı soy, tuzlu suda 20 dakika beklet. Kurulayıp az yağda yumuşayana kadar çevir.",
+      "Soğanları ince ince doğra, zeytinyağında kısık ateşte iyice yumuşat. Sarımsak, biber ve domatesi ekleyip pişir.",
+      "Tuzu, şekeri ve kıyılmış maydanozu ekle.",
+      "Patlıcanların ortasını açıp harcı doldur. Yarım su bardağı sıcak su ekleyip kısık ateşte 30 dakika pişir.",
+      "Soğuduktan sonra servis et."
+    ]
+  },
+  {
+    "id": "turk-5",
+    "ad": "Etli Kuru Fasulye",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "2 su bardağı kuru fasulye", "adlar": ["fasulye"]},
+      {"metin": "250 gram kuşbaşı et", "adlar": ["et"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "2 adet yeşil biber", "adlar": ["biber"]},
+      {"metin": "2 yemek kaşığı tereyağı", "adlar": ["tereyağı"]},
+      {"metin": "2 yemek kaşığı salça", "adlar": []},
+      {"metin": "Tuz, pul biber", "adlar": []}
+    ],
+    "adimlar": [
+      "Fasulyeleri bir gece önceden bol suda ıslat. Ertesi gün suyunu süz, taze suda yarı yumuşayana kadar haşla.",
+      "Eti tereyağında suyunu salıp çekene kadar kavur. Doğranmış soğanı ve biberi ekle.",
+      "Salçayı ekleyip bir iki dakika kavur.",
+      "Süzülmüş fasulyeyi ve üzerini iki parmak geçecek kadar sıcak su ekle. Et ve fasulye iyice yumuşayana kadar kısık ateşte pişir.",
+      "Tuzunu pişmeye yakın ekle. Pilavla servis et."
+    ]
+  },
+  {
+    "id": "turk-6",
+    "ad": "Pirinç Pilavı",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "2 su bardağı pirinç", "adlar": ["pirinç"]},
+      {"metin": "2 yemek kaşığı tereyağı", "adlar": ["tereyağı"]},
+      {"metin": "2 yemek kaşığı arpa şehriye", "adlar": []},
+      {"metin": "3 su bardağı sıcak su", "adlar": []},
+      {"metin": "Tuz", "adlar": []}
+    ],
+    "adimlar": [
+      "Pirinci ılık tuzlu suda 20 dakika beklet, suyu berraklaşana kadar yıkayıp süz.",
+      "Tereyağını erit, şehriyeyi rengi dönene kadar kavur. Pirinci ekleyip 3-4 dakika daha kavur.",
+      "Sıcak suyu ve tuzu ekle. Kaynayınca altını kıs, kapağı kapalı olarak suyunu çekene kadar pişir.",
+      "Ocaktan al, kapağın altına kağıt havlu koyup 15 dakika dinlendir."
+    ]
+  },
+  {
+    "id": "turk-7",
+    "ad": "Domatesli Bulgur Pilavı",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "2 su bardağı pilavlık bulgur", "adlar": ["bulgur"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "2 adet domates", "adlar": ["domates"]},
+      {"metin": "2 adet yeşil biber", "adlar": ["biber"]},
+      {"metin": "2 yemek kaşığı tereyağı", "adlar": ["tereyağı"]},
+      {"metin": "1 yemek kaşığı salça", "adlar": []},
+      {"metin": "3,5 su bardağı sıcak su, tuz", "adlar": []}
+    ],
+    "adimlar": [
+      "Doğranmış soğanı ve biberi tereyağında kavur. Salçayı ekleyip karıştır.",
+      "Rendelenmiş domatesi ekle, birkaç dakika pişir.",
+      "Yıkanmış bulguru, sıcak suyu ve tuzu ekle. Kısık ateşte suyunu çekene kadar pişir.",
+      "Ocaktan alıp 10 dakika dinlendir."
+    ]
+  },
+  {
+    "id": "turk-8",
+    "ad": "Cacık",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "2 su bardağı yoğurt", "adlar": ["yoğurt"]},
+      {"metin": "3 adet salatalık", "adlar": ["salatalık"]},
+      {"metin": "1 diş sarımsak", "adlar": ["sarımsak"]},
+      {"metin": "1 su bardağı soğuk su", "adlar": []},
+      {"metin": "Tuz, kuru nane, zeytinyağı", "adlar": []}
+    ],
+    "adimlar": [
+      "Salatalıkları küçük küçük doğra ya da rendele.",
+      "Yoğurdu suyla çırp, ezilmiş sarımsağı ve tuzu ekle.",
+      "Salatalıkları karıştır. Üzerine nane ve zeytinyağı gezdirip soğuk servis et."
+    ]
+  },
+  {
+    "id": "turk-9",
+    "ad": "Sigara Böreği",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "3 adet yufka", "adlar": []},
+      {"metin": "250 gram beyaz peynir", "adlar": ["beyaz peynir", "peynir"]},
+      {"metin": "Yarım demet maydanoz", "adlar": ["maydanoz"]},
+      {"metin": "Kızartmak için sıvı yağ", "adlar": []}
+    ],
+    "adimlar": [
+      "Peyniri çatalla ez, kıyılmış maydanozla karıştır.",
+      "Yufkaları üçgen dilimlere böl. Geniş kenara peynirli harçtan koy, yanlarını içe katlayıp sıkıca sar.",
+      "Ucunu suyla ıslatıp yapıştır.",
+      "Kızgın yağda her tarafı altın rengi olana kadar kızart. Kağıt havlu üzerine alıp servis et."
+    ]
+  },
+  {
+    "id": "turk-10",
+    "ad": "Kabak Mücveri",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "3 adet kabak", "adlar": ["kabak"]},
+      {"metin": "2 adet yumurta", "adlar": ["yumurta"]},
+      {"metin": "1 su bardağı un", "adlar": ["un"]},
+      {"metin": "100 gram beyaz peynir", "adlar": ["beyaz peynir", "peynir"]},
+      {"metin": "1 adet küçük soğan", "adlar": ["soğan"]},
+      {"metin": "Yarım demet maydanoz", "adlar": ["maydanoz"]},
+      {"metin": "Dereotu, tuz, karabiber, sıvı yağ", "adlar": []}
+    ],
+    "adimlar": [
+      "Kabakları rendele, biraz tuz serpip 10 dakika beklet. Sonra suyunu iyice sık.",
+      "Rendelenmiş soğanı, ezilmiş peyniri, kıyılmış yeşillikleri, yumurtaları ve unu ekleyip karıştır.",
+      "Kızgın yağa kaşıkla dök, iki tarafını da kızart.",
+      "Kağıt havlu üzerine al. Yoğurtla servis edebilirsin."
+    ]
+  },
+  {
+    "id": "turk-11",
+    "ad": "Sütlaç",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "1 litre süt", "adlar": ["süt"]},
+      {"metin": "Yarım su bardağı pirinç", "adlar": ["pirinç"]},
+      {"metin": "1 su bardağı şeker", "adlar": []},
+      {"metin": "2 yemek kaşığı nişasta", "adlar": []},
+      {"metin": "1 paket vanilya", "adlar": []}
+    ],
+    "adimlar": [
+      "Pirinci yıka, iki su bardağı suyla yumuşayana kadar haşla.",
+      "Sütü ekle, karıştırarak kaynat. Şekeri ilave et.",
+      "Nişastayı az soğuk suyla aç, karıştırarak tencereye dök. Koyulaşana kadar pişir.",
+      "Vanilyayı ekleyip kaselere paylaştır. Soğuduktan sonra servis et."
+    ]
+  },
+  {
+    "id": "turk-12",
+    "ad": "İzmir Köfte",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "500 gram kıyma", "adlar": ["kıyma"]},
+      {"metin": "4 adet patates", "adlar": ["patates"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "2 dilim bayat ekmek içi", "adlar": ["ekmek"]},
+      {"metin": "1 adet yumurta", "adlar": ["yumurta"]},
+      {"metin": "2 adet domates", "adlar": ["domates"]},
+      {"metin": "3 adet yeşil biber", "adlar": ["biber"]},
+      {"metin": "2 diş sarımsak", "adlar": ["sarımsak"]},
+      {"metin": "1 yemek kaşığı salça", "adlar": []},
+      {"metin": "Tuz, karabiber, kimyon, sıvı yağ", "adlar": []}
+    ],
+    "adimlar": [
+      "Kıymayı, rendelenmiş soğanı, ekmek içini, yumurtayı, ezilmiş sarımsağı ve baharatları yoğur. Parmak şeklinde köfteler yap.",
+      "Patatesleri elma dilimi doğra. Patatesleri ve köfteleri az yağda hafifçe kızart.",
+      "Hepsini tepsiye diz, üzerine domates ve biber dilimleri koy.",
+      "Salçayı iki su bardağı sıcak suyla açıp üzerine dök. 200 derece fırında köfteler tamamen pişene kadar yaklaşık 35 dakika pişir."
+    ]
+  },
+  {
+    "id": "turk-13",
+    "ad": "Mercimek Köftesi",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "1 su bardağı kırmızı mercimek", "adlar": ["mercimek"]},
+      {"metin": "1,5 su bardağı ince bulgur", "adlar": ["bulgur"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "Yarım demet maydanoz", "adlar": ["maydanoz"]},
+      {"metin": "Yarım limonun suyu", "adlar": ["limon"]},
+      {"metin": "4 dal yeşil soğan", "adlar": []},
+      {"metin": "2 yemek kaşığı salça", "adlar": []},
+      {"metin": "Zeytinyağı, tuz, kimyon, pul biber", "adlar": []}
+    ],
+    "adimlar": [
+      "Mercimeği 3 su bardağı suyla yumuşayana kadar haşla. Altını kapatıp bulguru ekle, kapağı kapalı 20 dakika beklet.",
+      "Doğranmış soğanı zeytinyağında kavur, salçayı ekleyip karıştır.",
+      "Salçalı soğanı ve baharatları mercimekli karışıma ekleyip yoğur.",
+      "Kıyılmış maydanozu, yeşil soğanı ve limon suyunu ekle. Elinle sıkarak şekil ver, marulla servis et."
+    ]
+  },
+  {
+    "id": "turk-14",
+    "ad": "Etli Nohut Yemeği",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "2 su bardağı nohut", "adlar": ["nohut"]},
+      {"metin": "300 gram kuşbaşı et", "adlar": ["et"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "1 adet domates", "adlar": ["domates"]},
+      {"metin": "2 yemek kaşığı tereyağı", "adlar": ["tereyağı"]},
+      {"metin": "1 yemek kaşığı salça", "adlar": []},
+      {"metin": "Tuz, karabiber", "adlar": []}
+    ],
+    "adimlar": [
+      "Nohutları bir gece önceden ıslat. Ertesi gün süzüp taze suda yarı yumuşayana kadar haşla.",
+      "Eti tereyağında kavur, doğranmış soğanı ekle. Salçayı ve rendelenmiş domatesi ilave et.",
+      "Nohutları ve üzerini geçecek kadar sıcak su ekle. Et ve nohut yumuşayana kadar kısık ateşte pişir.",
+      "Tuzunu ve karabiberini ekleyip 10 dakika daha pişir."
+    ]
+  },
+  {
+    "id": "turk-15",
+    "ad": "Tavuk Sote",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "500 gram kuşbaşı tavuk", "adlar": ["tavuk"]},
+      {"metin": "3 adet biber", "adlar": ["biber"]},
+      {"metin": "2 adet domates", "adlar": ["domates"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "2 diş sarımsak", "adlar": ["sarımsak"]},
+      {"metin": "200 gram mantar (isteğe bağlı)", "adlar": ["mantar"]},
+      {"metin": "Sıvı yağ, tuz, karabiber, kekik", "adlar": []}
+    ],
+    "adimlar": [
+      "Tavukları kızgın yağda suyunu çekip rengi dönene kadar kavur.",
+      "Doğranmış soğanı, biberi ve mantarı ekle, yumuşayana kadar pişir.",
+      "Sarımsağı ve doğranmış domatesi ekle. Kapağı kapalı olarak tavuklar tamamen pişene kadar yaklaşık 15 dakika pişir.",
+      "Tuzunu ve baharatlarını ekleyip pilavla servis et."
+    ]
+  },
+  {
+    "id": "turk-16",
+    "ad": "Çoban Salata",
+    "resim": "/static/turk-yemegi.svg",
+    "malzemeler": [
+      {"metin": "3 adet domates", "adlar": ["domates"]},
+      {"metin": "2 adet salatalık", "adlar": ["salatalık"]},
+      {"metin": "2 adet yeşil biber", "adlar": ["biber"]},
+      {"metin": "1 adet soğan", "adlar": ["soğan"]},
+      {"metin": "Yarım demet maydanoz", "adlar": ["maydanoz"]},
+      {"metin": "Yarım limonun suyu", "adlar": ["limon"]},
+      {"metin": "Zeytinyağı, tuz", "adlar": []}
+    ],
+    "adimlar": [
+      "Domatesleri, salatalıkları, biberleri ve soğanı küçük küçük doğra.",
+      "Kıyılmış maydanozu ekle.",
+      "Limon suyu, zeytinyağı ve tuzu karıştırıp üzerine dök. Bekletmeden servis et."
+    ]
+  }
+]

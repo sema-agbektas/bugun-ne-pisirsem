@@ -28,7 +28,7 @@ def tum_yemeklerde_ara(malzemeler):
                     yemekler[yemek["idMeal"]] = {
                         "id": yemek["idMeal"],
                         "ad": yemek["strMeal"],
-                        "resim": yemek["strMealThumb"],
+                        "resim": yemek["strMealThumb"] + "/medium",    # küçük boy resim
                         "bulunan": 0,
                     }
         for yemek_id in bu_malzemeyle:
@@ -59,6 +59,8 @@ def tarif_ara(malzemeler, sadece_turk):
     uygun_tarifler.sort(key=uyum_puani, reverse=True)
     en_iyiler = uygun_tarifler[:TARIF_SAYISI]
 
-    for tarif in en_iyiler:
-        tarif["ad"] = cevir(tarif["ad"])
+    # Türk tarifleri zaten Türkçe, sadece diğerlerinin adını çeviriyoruz
+    if not sadece_turk:
+        for tarif in en_iyiler:
+            tarif["ad"] = cevir(tarif["ad"])
     return en_iyiler

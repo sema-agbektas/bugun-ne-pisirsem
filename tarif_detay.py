@@ -3,9 +3,14 @@
 
 from ceviri import cevir
 from ortak import api_istek, malzeme_listesi, tarifte_var_mi
+from turk_tarifleri import turk_tarif_detay
 
 
 def tarif_detay(yemek_id, secilen_malzemeler):
+    # Türk tariflerinin numarası "turk-" ile başlar, onlar kendi dosyamızda
+    if yemek_id.startswith("turk-"):
+        return turk_tarif_detay(yemek_id, secilen_malzemeler)
+
     cevap = api_istek("lookup.php?i=" + yemek_id)
     if cevap["meals"] is None:    # bu numarada tarif yoksa
         return None

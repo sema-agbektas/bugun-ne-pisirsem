@@ -1,46 +1,57 @@
 # Türk yemekleri
+# Türk tarifleri internetten gelmez, turk_tarifleri.json dosyasında Türkçe olarak durur.
 # "Sadece Türk yemekleri" seçiliyken arama bu dosyadaki fonksiyonlarla yapılır.
 
-from ortak import api_istek, malzeme_listesi, tarifte_var_mi
+import json
+import os
 
-# Türk yemekleri ilk aramada bir kere indirilip burada saklanır
-turk_tarifleri = []
+TARIF_DOSYASI = os.path.join(os.path.dirname(__file__), "turk_tarifleri.json")
 
-
-def turk_tariflerini_getir():
-    # API'deki 30 Türk yemeğini malzemeleriyle birlikte indirir.
-    # Sadece ilk seferde indirir, sonra saklanan listeyi kullanır.
-    if len(turk_tarifleri) == 0:
-        # Önce geçici bir listeye indiriyoruz. Bağlantı yarıda koparsa
-        # eksik liste saklanmaz, sonraki aramada baştan indirilir.
-        inenler = []
-        ozetler = api_istek("filter.php?a=Turkish")["meals"]
-        for ozet in ozetler:
-            yemek = api_istek("lookup.php?i=" + ozet["idMeal"])["meals"][0]
-            inenler.append(yemek)
-        # Hepsi indi, artık saklayabiliriz
-        turk_tarifleri.extend(inenler)
-    return turk_tarifleri
+with open(TARIF_DOSYASI, encoding="utf-8") as dosya:
+    turk_tarifleri = json.load(dosya)
 
 
 def turk_yemeklerinde_ara(malzemeler):
     sonuclar = []
-    for yemek in turk_tariflerini_getir():
+    for yemek in turk_tarifleri:
+        # Bu tarifte geçen bütün malzeme adlarını tek listede topla
         tarif_malzemeleri = []
-        for malzeme in malzeme_listesi(yemek):
-            tarif_malzemeleri.append(malzeme["ad"])
+        for malzeme in yemek["malzemeler"]:
+            tarif_malzemeleri.extend(malzeme["adlar"])
 
         # Seçilen malzemelerden kaçı bu tarifte var?
         bulunan = 0
         for malzeme in malzemeler:
-            if tarifte_var_mi(malzeme, tarif_malzemeleri):
+            if malzeme in tarif_malzemeleri:
                 bulunan = bulunan + 1
 
         if bulunan > 0:
             sonuclar.append({
-                "id": yemek["idMeal"],
-                "ad": yemek["strMeal"],
-                "resim": yemek["strMealThumb"],
+                "id": yemek["id"],
+                "ad": yemek["ad"],
+                "resim": yemek["resim"],
                 "bulunan": bulunan,
             })
     return sonuclar
+
+
+def turk_tarif_detay(yemek_id, secilen_malzemeler):
+    # Numarası verilen Türk tarifini bulur, elimizde olan malzemeleri işaretler.
+    for yemek in turk_tarifleri:
+        if yemek["id"] == yemek_id:
+            malzemeler = []
+            for malzeme in yemek["malzemeler"]:
+                elimde_var = False
+                for secilen in secilen_malzemeler:
+                    if secilen in malzeme["adlar"]:
+                        elimde_var = True
+                malzemeler.append({"metin": malzeme["metin"], "elimde_var": elimde_var})
+
+            return {
+                "ad": yemek["ad"],
+                "resim": yemek["resim"],
+                "malzemeler": malzemeler,
+                "adimlar": yemek["adimlar"],
+                "video": None,
+            }
+    return None    # bu numarada tarif yok

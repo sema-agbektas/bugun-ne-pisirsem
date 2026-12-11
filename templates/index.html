@@ -65,7 +65,7 @@
         <section class="liste">
           {% for tarif in tarifler %}
             <a class="kart" href="/tarif/{{ tarif.id }}?{% for m in malzemeler %}m={{ m }}&{% endfor %}{% if sadece_turk %}turk=1{% endif %}">
-              <img src="{{ tarif.resim }}/medium" alt="{{ tarif.ad }}">
+              <img src="{{ tarif.resim }}" alt="{{ tarif.ad }}">
               <div class="kart-yazi">
                 <h2>{{ tarif.ad }}</h2>
                 <span class="rozet">%{{ tarif.uyum }} uyumlu</span>
